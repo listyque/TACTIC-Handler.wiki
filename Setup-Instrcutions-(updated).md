@@ -22,4 +22,4 @@ Now you can browse TACTIC from your browser http://127.0.0.1:9123. So the TACTIC
 
 Navigate to you TACTIC Handler dir and try run main_standalone.pyw. Probably you will see some Message and welcoming to go in Configuration, click it.
 What's next you can see in video:
-[YouTube](www.youtube.com/watch?v=z6sDVUhGNbI)
+www.youtube.com/watch?v=z6sDVUhGNbI

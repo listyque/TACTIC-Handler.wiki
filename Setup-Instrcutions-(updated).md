@@ -7,6 +7,7 @@ Or run from maya, copy paste all from main_maya.py, or use it as hotkey(instruct
 Create assets and have fun!
 
 P.S. Everything is buggy
+If you see any bug or have suggestions or feature request feel free to write to me.
 
 Step by step:
 You need Linux, or Windows.
@@ -21,3 +22,4 @@ Now you can browse TACTIC from your browser http://127.0.0.1:9123. So the TACTIC
 
 Navigate to you TACTIC Handler dir and try run main_standalone.pyw. Probably you will see some Message and welcoming to go in Configuration, click it.
 What's next you can see in video:
+[YouTube](www.youtube.com/watch?v=z6sDVUhGNbI)

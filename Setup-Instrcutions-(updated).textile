@@ -1,4 +1,4 @@
-First use setup instructions:
+# First use setup instructions:
 
 Install Southpaw TACTIC v 4.4 v04
 Create empty project from a project template (lies here:\project_templates\cgshort.zip), or you can make your own template template, using tactic web interface.
@@ -9,7 +9,9 @@ Create assets and have fun!
 P.S. Everything is buggy
 If you see any bug or have suggestions or feature request feel free to write to me.
 
-Step by step:
+***
+
+# Step by step:
 You need Linux, or Windows.
 Download Tactic 4.4 v04 Team or WM or Enterprise.
 Install tactic on your system, d:/tactic for example (on Windows).

@@ -1,3 +1,4 @@
+----
 from pprint import pprint
 from thlib.environment import dl, tc, gf, cfg_controls, env_inst, env_mode, env_tactic, env_server, env_read_config, env_read_config
 tc = tc()
@@ -28,3 +29,4 @@ parent_stypes = stype.get_parent_stypes()
 parent_stypes[0].get_code()
 print(sobject.get_related_sobjects(parent_stype=parent_stypes[0])) # Getting all related to sobject sobjects
 print(dir(sobject)) # dir all useful methods
+----

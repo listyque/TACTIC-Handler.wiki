@@ -1,6 +1,6 @@
 ----
 from pprint import pprint
-from thlib.environment import dl, tc, gf, cfg_controls, env_inst, env_mode, env_tactic, env_server, env_read_config, env_read_config
+from thlib.environment import dl, tc, gf, cfg_controls, env_inst, env_mode, env_tactic, env_server, env_write_config, env_read_config
 tc = tc()
 gf = gf()
 

@@ -4,7 +4,7 @@
 
 Справка открывается из главного меню. Кнопка справки в рабочем инструменте сразу показывает статью о нём: назначение команд, настройки и порядок действий.
 
-![Справка TACTIC Handler: каталог тем, поиск по статьям и руководство по базе знаний](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/help.png)
+![Справка TACTIC Handler: каталог тем, поиск по статьям и руководство по базе знаний](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/help.png)
 
 ## Каталог и поиск
 

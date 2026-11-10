@@ -4,7 +4,7 @@
 
 Knowledge Base stores project articles: instructions, technical notes and delivery requirements. Articles have permanent links, attachments and links to project objects. Its panel can sit beside Item View.
 
-![TACTIC Handler: project handbook, linked Survey Drone asset and article outline](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/knowledge-base.png)
+![TACTIC Handler: project handbook, linked Survey Drone asset and article outline](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/knowledge-base.png)
 
 ## Links to project objects
 
@@ -25,11 +25,11 @@ Move articles between sections or change their order. Readers see the new struct
 
 ## Visual and Markdown
 
-![TACTIC Handler article editor: formatting tools and Visual / Markdown modes](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/knowledge-editor.png)
+![TACTIC Handler article editor: formatting tools and Visual / Markdown modes](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/knowledge-editor.png)
 
 **Visual** mode formats text using editor controls. **Markdown** opens the same article’s source. Both support headings, lists, tables, quotes, images, links and code blocks.
 
-![The same article in Handler's Markdown editor](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/knowledge-markdown.png)
+![The same article in Handler's Markdown editor](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/knowledge-markdown.png)
 
 Files upload to the article’s library and use the publication system for storage. Insert them in the text or share a permanent link. Asset links return to the project objects themselves.
 
@@ -46,7 +46,7 @@ Local checkpoints are stored in the Handler profile on this computer. Server dra
 
 ## Revision history
 
-![TACTIC Handler: reading an earlier revision with the historical-preview banner](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/knowledge-history.png)
+![TACTIC Handler: reading an earlier revision with the historical-preview banner](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/knowledge-history.png)
 
 **Change history** lists authors, dates and changed fields. Open a revision to read its title, summary and body. Historical viewing does not restore or republish an earlier version.
 

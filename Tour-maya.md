@@ -4,7 +4,7 @@
 
 The Maya plugin runs Handler commands in an open Maya session. It opens, imports and references files and prepares scenes for check-in. The connection uses the local Handler Server.
 
-![Maya 2023: demonstration blockout and native Orbit Studio shelf created by the TH connector](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/maya-shelf.png)
+![Maya 2023: demonstration blockout and native Orbit Studio shelf created by the TH connector](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/maya-shelf.png)
 
 *Maya 2023 with the Orbit Studio shelf created by the Handler connector. The scene is a demonstration blockout.*
 
@@ -36,11 +36,11 @@ Maya owns its native scene operations. TACTIC authentication, naming, repository
 
 Script Shelf runs saved scripts from buttons beside Search. Each button has a label, icon and tooltip; the script receives the project and current selection.
 
-![Standard Item View and the project's shared shelf](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/item-view-shelf.png)
+![Standard Item View and the project's shared shelf](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/item-view-shelf.png)
 
 A **personal shelf** belongs to the signed-in user. A **shared shelf** provides team tools and requires the appropriate authoring permissions. Either owner can have a common set or a shelf assigned to a specific sidebar tab. Editing a personal shelf does not rewrite the shared definition.
 
-![Shared shelf editor: three saved read-only project scripts](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/shelf-editor.png)
+![Shared shelf editor: three saved read-only project scripts](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/shelf-editor.png)
 
 Save a script in Script Editor, then add it to the shelf. Choose its execution environment: local Python, the server or a DCC session. The script’s own execution permissions apply.
 
@@ -48,7 +48,7 @@ Save a script in Script Editor, then add it to the shelf. Choose its execution e
 
 When a connected Maya client advertises `create_script_shelf`, the editor can create or update a native shelf. Enter its name and confirm replacement when it already exists. The first button starts or reveals Handler. The remaining buttons preserve order, labels, tooltips, rendered icons and project-script references. Maya persists the tab through its native shelf mechanism.
 
-![Native Maya buttons: Handler and Assets, Tasks, Versions tools](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/maya-shelf-strip.png)
+![Native Maya buttons: Handler and Assets, Tasks, Versions tools](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/maya-shelf-strip.png)
 
 An exported shelf is saved in Maya. Update it from Handler’s editor after changing its buttons or permissions.
 

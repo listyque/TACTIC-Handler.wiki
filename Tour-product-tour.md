@@ -12,7 +12,7 @@
 
 [Plugin examples: Batch Render and the restored VFX template →](https://github.com/listyque/TACTIC-Handler/wiki/Tour-plugins)
 
-![TACTIC Handler — Item View with six Orbit Studio production assets](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/item-view.png)
+![TACTIC Handler — Item View with six Orbit Studio production assets](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/item-view.png)
 
 *Current application screenshots. Orbit Studio, its people and materials are demonstration data.*
 
@@ -45,13 +45,13 @@ Search tabs retain their state. Filters define the server query; tags and quick 
 
 The standard continuous tree exposes object previews, related records, processes, tasks and snapshot versions inline. Expand a publication to inspect the actual versions, descriptions and file previews. Compact rows and versions-right/versions-bottom modes reorganize the same native object view; custom Item Layouts are an additional authoring option.
 
-![Standard Item View](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/item-view-standard.png)
+![Standard Item View](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/item-view-standard.png)
 
 ### Item Layouts
 
 **Item Layouts** configures cards and rows: text, images, fields and actions. The editor binds elements to object data and previews project records. A saved layout can be assigned to a view.
 
-![Item Layouts — structure, live object preview and editable properties](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/item-layouts.png)
+![Item Layouts — structure, live object preview and editable properties](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/item-layouts.png)
 
 **Page layouts, item layouts and columns have distinct jobs:** a page composes a workspace, an item layout composes one object, and a table view chooses its fields and widgets. The sidebar connects these definitions to project navigation. [Item Layouts Help](https://github.com/listyque/TACTIC-Handler/wiki/Help-item_layouts)
 
@@ -59,7 +59,7 @@ The standard continuous tree exposes object previews, related records, processes
 
 **Docks** are the panels that make up the workspace. Place them side by side, combine them into tabs or hide them. A review layout can give most of the space to a preview and notes; planning can put objects beside tasks.
 
-![Review arrangement — visual objects with a following context panel](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/docks-review.png)
+![Review arrangement — visual objects with a following context panel](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/docks-review.png)
 
 ### Panel arrangement
 
@@ -67,7 +67,7 @@ Drag a panel's grip toward an edge to split the target, toward its center to cre
 
 Handler supports floating panels and detached native dock windows, including a second-monitor arrangement. Panel geometry is restored within available screens.
 
-![Planning arrangement — object browsing and tasks share the workspace](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/docks-planning.png)
+![Planning arrangement — object browsing and tasks share the workspace](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/docks-planning.png)
 
 | Workspace | A useful composition |
 | --- | --- |
@@ -88,7 +88,7 @@ A preset stores panels and their arrangement. Saved searches and editor drafts a
 
 Sidebar Editor assigns a Search Type, initial search, view, dock preset and script shelf to each navigation entry. Asset review might open cards and review panels; Asset planning might open a search and tasks. Entry visibility is configured by group.
 
-![Sidebar Editor — an asset-review entry and its workspace settings](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/sidebar.png)
+![Sidebar Editor — an asset-review entry and its workspace settings](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/sidebar.png)
 
 | Editor area | What you build |
 | --- | --- |
@@ -106,7 +106,7 @@ Rename the display title to change the label while retaining the internal identi
 
 **Details / SObject Report** collects an object’s description, participants, tasks, notes, files and history. Its header shows the preview and summary figures; sections below link to the underlying records.
 
-![SObject Report — identity, work summary and participants for Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/object-overview.png)
+![SObject Report — identity, work summary and participants for Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/object-overview.png)
 
 | Section | Contents |
 | --- | --- |
@@ -122,7 +122,7 @@ From the overview, a task opens in Task Manager and Inspector, a note in its pro
 
 Workflow executes pipeline rules on the server: updating tasks, handling dependencies, calling scripts and sending notifications. A graph can contain parallel branches and approvals. The object’s production pipeline and a task’s status pipeline are configured separately.
 
-![Workflow canvas — Concept, Model, Look development, Rig, Review and Publish](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/workflow.png)
+![Workflow canvas — Concept, Model, Look development, Rig, Review and Publish](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/workflow.png)
 
 *Pipeline with parallel look development and rigging, an approval and an automatic action.*
 
@@ -147,13 +147,13 @@ The server stores and executes the pipeline. Handler provides a native editor an
 
 Edits remain explicit drafts until saved. Bulk changes apply to the selected tasks; the inspector keeps a task's object and discussion accessible. Server permissions determine the readable fields and available edits.
 
-![Task Manager with project tasks, assignments, progress and dates](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/tasks.png)
+![Task Manager with project tasks, assignments, progress and dates](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/tasks.png)
 
 ### Gantt, calendar and time tracking
 
 Gantt places tasks on a timeline. Move or resize bars, edit progress, change scale or group the rows. Dependencies, overlapping assignments and scheduling warnings are displayed; undated tasks remain accessible.
 
-![Gantt view with overlapping assignments, progress and scheduling warnings](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/gantt.png)
+![Gantt view with overlapping assignments, progress and scheduling warnings](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/gantt.png)
 
 *Gantt displays dependencies but does not automatically reschedule related tasks.*
 
@@ -163,7 +163,7 @@ The task calendar and agenda provide a date-oriented view; milestones represent 
 
 **Messages** supports direct and group conversations, including people from different projects. It has Favorites, replies, mentions, reactions, pins, forwarding, search and member management. Files can be picked, dragged in or pasted; unfinished messages remain in drafts.
 
-![Messages — a production review conversation with four project participants](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/messages.png)
+![Messages — a production review conversation with four project participants](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/messages.png)
 
 **Notes** belong to an object, process or task and store feedback and review decisions. **Knowledge Base** holds articles and instructions with attachments and revision history. Notifications and activity entries link to changed records.
 
@@ -173,7 +173,7 @@ The task calendar and agenda provide a date-oriented view; milestones represent 
 
 **Activity Feed** shows project events: notes, publications, tasks, field changes and time entries. Each event includes its author, time, details and a link to the object or task. An object’s Activity section shows its history and available events from related records.
 
-![Activity Feed — server-backed project events and their actors](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/activity-feed.png)
+![Activity Feed — server-backed project events and their actors](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/activity-feed.png)
 
 Filter by people and activity category, exclude your own actions, search loaded events or choose a day from the calendar. Older events load while scrolling; calendar counts cover accessible history beyond the currently loaded list. Dates follow the user's local timezone, while relative ages use synchronized server time.
 
@@ -188,7 +188,7 @@ Check-in registers files against an object and process. In Handler, preparation 
 3. Submit the operation. Each queue item reports its progress and result; the queue is not one atomic transaction for every item.
 4. Browse the resulting snapshots, compare image versions, and open or check out the files needed for the next task.
 
-![Commit Queue — Survey Drone version and resolved path](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/commit-queue.png)
+![Commit Queue — Survey Drone version and resolved path](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/commit-queue.png)
 
 Check-in supports grouped or separate publications and native ingest relationships. Destination collisions preserve existing files. Move removes its source only after confirmed success; uncertain completion must be reconciled rather than blindly repeated. Local preparation and transfer remain visible instead of being hidden behind the final snapshot record.
 
@@ -198,7 +198,7 @@ A snapshot ties a version to its object, process/context, author, description an
 
 **Naming Editor** defines rule conditions, contexts, filename and directory patterns, sandbox paths and repository aliases. Patterns use object, snapshot and file data, with TSQL conditions and trusted saved scripts where needed. The editor previews the rule’s result.
 
-![Naming editor — context matching, path patterns and native preview](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/naming.png)
+![Naming editor — context matching, path patterns and native preview](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/naming.png)
 
 For example, a rule can derive a filename from the object's name, version and extension: `{sobject.name}_v{version}.{ext}`. The native naming engine resolves the actual paths at publication time. A preview is not a reservation: the final check-in still validates the version and collisions. Script-based naming executes trusted project code.
 
@@ -206,7 +206,7 @@ For example, a rule can derive a filename from the object's name, version and ex
 
 Synchronize the scope you need: selected objects, processes, versions or related children. Presets retain recurring choices; full/partial synchronization and update-only discovery support different working sets. The queue exposes discovery, transfer, cancellation, retry and conflict policy.
 
-![Repository Sync — process and version scope for the current project](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/repository-sync.png)
+![Repository Sync — process and version scope for the current project](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/repository-sync.png)
 
 **Watch Folders** bind a project and a local path to matching/check-in rules and feed discovered work into Commit Queue. They do not turn saving a repository setting into an implicit move or deletion. These are Handler desktop capabilities; they are distinct from Stream's browser upload/download workflow.
 
@@ -243,7 +243,7 @@ export function describe(model, width, height, language) {
 
 Shared building blocks cover fields, buttons, selectors, virtualized lists, tables, graphs, editors and window structure. Themes, translations, focus and input behavior belong to the contract as well as geometry. **Component showcase** makes those building blocks inspectable inside the application.
 
-![Component showcase — shared controls rendered in the application](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/frame-showcase.png)
+![Component showcase — shared controls rendered in the application](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/frame-showcase.png)
 
 XML views and visual editor documents store project configuration. Frame modules define interface components. Stream and Handler ship separately, each with a copy of the shared descriptions. [Frame contracts](https://github.com/listyque/TACTIC-Handler/wiki/Frame)
 
@@ -251,7 +251,7 @@ XML views and visual editor documents store project configuration. Frame modules
 
 **Script Editor** runs a script or a selection, displays results and errors and saves scripts to the project library. It has tabs, drafts, undo, highlighting, completion, search and replace, and an outline. Folders organize the library.
 
-![Script Editor — saved project script and production record query](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/script-editor.png)
+![Script Editor — saved project script and production record query](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/script-editor.png)
 
 | Runtime | Owner and context |
 | --- | --- |
@@ -269,7 +269,7 @@ The editor shows the execution target. Local Python and DCC output return to the
 
 **Administration** defines the project model: Search Types, fields, relationships, views and actions. Asset and Shot are example types; studios can create their own. The schema graph shows the relationships between them.
 
-![Project schema — entities and relationships in Orbit Studio](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/schema.png)
+![Project schema — entities and relationships in Orbit Studio](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/schema.png)
 
 | Section | What you configure |
 | --- | --- |
@@ -287,7 +287,7 @@ The editor shows the execution target. Local Python and DCC output return to the
 | **Groups** | Membership and shared access configuration. |
 | **Access rules** | Inherited and explicit allow/deny rules; effective access checks for a user. |
 
-![Access rules — group permissions and explicit allow/deny configuration](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/access-rules.png)
+![Access rules — group permissions and explicit allow/deny configuration](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/access-rules.png)
 
 Editors keep drafts until Save or Discard. Saving checks the revision and server permissions. [Administration Help](https://github.com/listyque/TACTIC-Handler/wiki/Help-administration)
 
@@ -295,7 +295,7 @@ Editors keep drafts until Save or Discard. Saving checks the revision and server
 
 A server account is shared across projects. It holds the profile, contact details, settings and group memberships. Tasks, messages, publications and activity records refer to that account as their author.
 
-![Users — directory, profile, account and group editing](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/users.png)
+![Users — directory, profile, account and group editing](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/users.png)
 
 ### Accounts
 
@@ -305,7 +305,7 @@ New accounts receive an initial password, profile and groups. Stored passwords a
 
 Groups manage membership and descriptions. Access rules manage the policy: access level, project scope, supported object/process/status/action rules, inheritance and explicit allow/deny. Sidebar visibility is a separate part of the interface policy; hiding a link is not the same as denying access to its records.
 
-![Groups — membership and server group configuration](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/groups.png)
+![Groups — membership and server group configuration](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/groups.png)
 
 Effective access combines all of the user’s groups, inheritance and explicit rules. Check the result for a specific account after configuration. A single group’s matrix shows only that part of the policy.
 
@@ -315,7 +315,7 @@ Onboarding includes the account, group membership, project permissions and sideb
 
 **Configuration** contains connection, storage and client settings. Each page keeps a draft: Apply affects the current page, while Save handles pending changes. Leaving unsaved settings prompts a warning. Appearance changes can be previewed and reverted.
 
-![Configuration — appearance, theme and workspace preferences](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/configuration.png)
+![Configuration — appearance, theme and workspace preferences](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/configuration.png)
 
 | Area | Purpose |
 | --- | --- |
@@ -339,7 +339,7 @@ Supported server XML settings expose service, network, security, directory and s
 
 **External agent** reads tasks, notes and publications for selected objects. Conversation context includes the project, page, Search Type and selection. Writing requires separate permission.
 
-![Assistant — Survey Drone tasks, notes and file versions](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/assistant.png)
+![Assistant — Survey Drone tasks, notes and file versions](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/assistant.png)
 
 In this request, the assistant found a completed modeling task without a model publication. The separate presentation covers conversations, providers, attachments, changes and scripts.
 
@@ -349,7 +349,7 @@ In this request, the assistant found a completed modeling task without a model p
 
 A dashboard combines metrics, reports, charts, Item View, forms and actions. Detail blocks can follow the selected object. Pages are saved in the project and opened from the sidebar; user permissions determine data access.
 
-![Production overview — live task metrics, status distribution, workload and Item View](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/dashboard-overview.png)
+![Production overview — live task metrics, status distribution, workload and Item View](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/dashboard-overview.png)
 
 **[Explore custom dashboards and their visual editor →](https://github.com/listyque/TACTIC-Handler/wiki/Tour-dashboards)**
 

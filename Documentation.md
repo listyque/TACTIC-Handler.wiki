@@ -8,6 +8,9 @@ check-in queue and DCC router are distinct from Stream's server runtime.
 The product handbook covers setup, workflows, and operational notes.
 [English](https://github.com/listyque/TACTIC-Handler/wiki/Handbook) · [Русский](https://github.com/listyque/TACTIC-Handler/wiki/Handbook-ru)
 
+Windows Clean/Demo downloads and combined bundles:
+[English](https://github.com/listyque/TACTIC-Handler/wiki/Windows) · [Русский](https://github.com/listyque/TACTIC-Handler/wiki/Windows-ru).
+
 ## Product presentations
 
 - Visual presentation: [English](https://github.com/listyque/TACTIC-Handler/blob/modern-main/README.md) · [Русский](https://github.com/listyque/TACTIC-Handler/blob/modern-main/README.ru.md).

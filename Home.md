@@ -1,4 +1,4 @@
-# ![TACTIC Handler](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/readme/wordmark.svg)
+# ![TACTIC Handler](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/readme/wordmark.svg)
 
 [English](https://github.com/listyque/TACTIC-Handler/wiki/Home) · [Русский](https://github.com/listyque/TACTIC-Handler/wiki/Home-ru)
 
@@ -8,7 +8,7 @@ Handler connects project records to the files on an artist’s workstation. Use 
 
 ## Start here
 
-1. [Install Handler and connect to a server](https://github.com/listyque/TACTIC-Handler/wiki/Handbook).
+1. [Windows downloads: clean and demo](https://github.com/listyque/TACTIC-Handler/wiki/Windows) · [Connect to a server](https://github.com/listyque/TACTIC-Handler/wiki/Handbook).
 2. [Open a project and find your way around](https://github.com/listyque/TACTIC-Handler/wiki/Help-getting_started).
 3. [Explore Handler in screenshots](https://github.com/listyque/TACTIC-Handler/wiki/Tour-product-tour).
 

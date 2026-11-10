@@ -32,4 +32,4 @@ inspect the remaining objects before making another deletion request.
 
 Examples use test data and show the panel content. The surrounding window or dock keeps its normal behavior.
 
-![Selected dependencies](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/frame-objects-delete-groups-en.png)
+![Selected dependencies](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/frame-objects-delete-groups-en.png)

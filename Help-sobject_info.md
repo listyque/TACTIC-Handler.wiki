@@ -63,7 +63,7 @@ When inspecting a task record itself, the title shows its process and referenced
 
 Examples use test data and show the panel content. The surrounding window or dock keeps its normal behavior.
 
-![Object report header](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/frame-objects-report-header-en.png)
+![Object report header](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/frame-objects-report-header-en.png)
 
 Object reports and record editors are modal windows. Close the report to return to the workspace; selecting a task, note or linked object closes it and opens that context. Tasks use their own project, including when opened from another project, and show logged hours for that exact task.
 

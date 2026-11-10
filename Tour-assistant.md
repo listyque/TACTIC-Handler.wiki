@@ -6,7 +6,7 @@ The assistant reads project records, answers questions and prepares changes. Con
 
 The window is called **External agent**. It requires an administrator account, an AI provider profile and a connected executor. The executor runs model requests and tools on the selected machine.
 
-![Assistant report on Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/assistant.png)
+![Assistant report on Survey Drone](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/assistant.png)
 
 *Survey Drone in the Orbit Studio demonstration project. This request made no changes to project data.*
 
@@ -24,7 +24,7 @@ The request was to **read Survey Drone’s tasks, assignees, planned dates, note
 
 The report distinguishes the completed task from the missing model publication. It also avoids treating the reviewer’s notes as approval of the latest version.
 
-![The same conversation's operation details in the Stream browser](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/assistant-tools.png)
+![The same conversation's operation details in the Stream browser](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/assistant-tools.png)
 
 ## Available tools
 
@@ -72,7 +72,7 @@ A script starts inactive. Review its source, run a trial in verified isolation a
 
 ## Models and executors
 
-![AI provider configuration in the Stream browser interface](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/assistant-providers.png)
+![AI provider configuration in the Stream browser interface](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/assistant-providers.png)
 
 | Provider family | Connection |
 | --- | --- |

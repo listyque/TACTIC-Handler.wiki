@@ -13,7 +13,7 @@ Handler может запускать инструменты для рабоче
 
 Batch Render написан для Handler под производственный процесс Niki. Оператор собирает эпизоды, выбирает шоты и запускает их последовательно. Плагин находит опубликованную сцену шота и собирает зависимости по пресетам репозитория проекта.
 
-![Batch Render: два подготовленных эпизода и управление отдельными шотами](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/batch-render.png)
+![Batch Render: два подготовленных эпизода и управление отдельными шотами](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/batch-render.png)
 
 *Свежий снимок текущего нативного плагина с демонстрационной очередью без подключения к серверу. Очередь на паузе; для этой презентации кадры не рендерились.*
 
@@ -51,7 +51,7 @@ VFX взят из оригинального шаблона Southpaw TACTIC. В 
 
 В **Shot Planner** список ассетов расположен рядом со списком шотов. Фильтры позволяют отобрать ассеты по категории, секвенции или шоту. Через элементы управления связями ассеты назначаются шотам; **Sequence Planner** работает с аналогичной связью на уровне секвенции. Сохранённые связи затем доступны в представлениях объектов.
 
-![VFX Shot Planner: фильтры ассетов, список шотов и связи между ними](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/vfx-planner.png)
+![VFX Shot Planner: фильтры ассетов, список шотов и связи между ними](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/vfx-planner.png)
 
 ### Рабочий лист шота
 
@@ -61,7 +61,7 @@ VFX взят из оригинального шаблона Southpaw TACTIC. В 
 
 Сохранённый сценарий Review начинается со snapshot. Пользователь выбирает сессию просмотра и отправляет туда эту публикацию; сервер проверяет, что её контекст и версия всё ещё совпадают. Запись ревью остаётся связана с обсуждаемой версией.
 
-![VFX Review: SH010, первая версия animation и выбранная сессия просмотра](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/vfx-review.png)
+![VFX Review: SH010, первая версия animation и выбранная сессия просмотра](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/vfx-review.png)
 
 ### Что восстановлено
 

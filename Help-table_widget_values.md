@@ -8,7 +8,7 @@
 <element name="tags"><display class="ArrayTableElementWdg" /></element>
 ```
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/table-widget-array-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/table-widget-array-th.png)
 
 ## XmlWdg
 
@@ -16,7 +16,7 @@
 <element name="snapshot"><display class="XmlWdg" /></element>
 ```
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/table-widget-xml-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/table-widget-xml-th.png)
 
 ## tactic.ui.table.JsonElementWdg
 
@@ -24,7 +24,7 @@
 <element name="metadata"><display class="tactic.ui.table.JsonElementWdg" /></element>
 ```
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/table-widget-json-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/table-widget-json-th.png)
 
 ## tactic.ui.table.SnapshotVersionElementWdg
 
@@ -32,7 +32,7 @@
 <element name="version"><display class="tactic.ui.table.SnapshotVersionElementWdg" /></element>
 ```
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/table-widget-snapshot_version-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/table-widget-snapshot_version-th.png)
 
 Arrays convert || to comma-space; NULL is empty. XML decompresses native zlib: values for display only and preserves invalid text with a diagnostic. JSON uses sorted keys, two-space indentation and the configured height. Snapshot versions show No version / Latest / Current / padded positive numbers; NULL now shows No version. No display operation changes a record or executes text as HTML/JS.
 

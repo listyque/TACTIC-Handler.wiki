@@ -4,7 +4,7 @@
 
 Open Help from the main menu. A tool’s Help button goes straight to its article, with command descriptions, settings and procedures.
 
-![TACTIC Handler Help: topic catalog, article search and the Knowledge Base guide](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/help.png)
+![TACTIC Handler Help: topic catalog, article search and the Knowledge Base guide](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/help.png)
 
 ## Catalog and search
 

@@ -4,7 +4,7 @@
 
 Maya-плагин выполняет команды Handler в открытой сессии Maya. Через него можно открыть файл, импортировать содержимое, создать reference и подготовить сцену к чекину. Подключение идёт через локальный Handler Server.
 
-![Maya 2023: демонстрационный блокинг и нативная полка Orbit Studio, созданная коннектором TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/maya-shelf.png)
+![Maya 2023: демонстрационный блокинг и нативная полка Orbit Studio, созданная коннектором TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/maya-shelf.png)
 
 *Maya 2023 с полкой Orbit Studio, созданной коннектором Handler. Сцена — демонстрационный блокинг.*
 
@@ -36,11 +36,11 @@ Maya отвечает за собственные операции со сцен
 
 Script Shelf запускает сохранённые скрипты из кнопок рядом с поиском. У кнопки есть подпись, иконка и подсказка; скрипт получает проект и текущее выделение.
 
-![Обычный Item View и общая полка проекта](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/item-view-shelf.png)
+![Обычный Item View и общая полка проекта](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/item-view-shelf.png)
 
 **Личная полка** принадлежит текущему пользователю. **Общая полка** задаёт инструменты команды; её настройка требует соответствующих прав. В обоих случаях можно использовать общий набор или отдельную полку для конкретной вкладки sidebar. Изменение личной полки не переписывает общую.
 
-![Редактор общей полки: три сохранённых читающих скрипта проекта](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/shelf-editor.png)
+![Редактор общей полки: три сохранённых читающих скрипта проекта](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/shelf-editor.png)
 
 Скрипт сохраняется в Script Editor, затем добавляется на полку. При настройке выбирается среда исполнения: локальный Python, сервер или DCC-сессия. Права на запуск остаются правами самого скрипта.
 
@@ -48,7 +48,7 @@ Script Shelf запускает сохранённые скрипты из кн�
 
 При подключённом клиенте Maya с возможностью `create_script_shelf` редактор предлагает создать или обновить нативную полку. Укажите её имя и подтвердите замену существующей. Первая кнопка запускает или показывает Handler; остальные сохраняют порядок, подписи, подсказки, иконки и ссылки на проектные скрипты. Maya сохраняет вкладку штатным механизмом shelves.
 
-![Нативные кнопки Maya: Handler и инструменты Assets, Tasks, Versions](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/maya-shelf-strip.png)
+![Нативные кнопки Maya: Handler и инструменты Assets, Tasks, Versions](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/maya-shelf-strip.png)
 
 Экспортированная полка сохраняется в Maya. После изменения кнопок или прав её нужно обновить из редактора Handler.
 

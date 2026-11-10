@@ -6,7 +6,7 @@ The overview and editor below run in **native Qt Quick in Handler**, connected t
 
 A dashboard is a project page containing the reports, objects and actions you choose. Build it in the visual editor and open it from the sidebar. The examples below show a production overview and an asset workspace.
 
-![Production overview with four metrics, grouped reports, a status chart and an asset navigator](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/dashboard-overview.png)
+![Production overview with four metrics, grouped reports, a status chart and an asset navigator](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/dashboard-overview.png)
 
 *Orbit Studio demonstration project. Figures are calculated from its records.*
 
@@ -20,7 +20,7 @@ Reports recalculate when the page refreshes and respect the user’s access to r
 
 **Asset desk** puts objects on the left and the selected asset’s preview, description and actions on the right. Editing and notes open from here.
 
-![Asset desk with Item View, selected-object information and native actions](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/dashboard-desk.png)
+![Asset desk with Item View, selected-object information and native actions](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/dashboard-desk.png)
 
 Details and actions follow the selection. Different object types in the tree can have separate detail groups.
 
@@ -28,7 +28,7 @@ Details and actions follow the selection. Different object types in the tree can
 
 Open **Administration → Page layouts**. The block tree sits beside a preview using project data and the element’s properties. Rearrange blocks, change sizes and spacing, align and snap them into place. The editor includes undo, width previews and an XML view.
 
-![Page layouts editor with block structure, production-data preview and properties](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/dashboard-editor.png)
+![Page layouts editor with block structure, production-data preview and properties](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/dashboard-editor.png)
 
 | Building blocks | What they add |
 | --- | --- |

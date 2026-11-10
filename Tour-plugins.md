@@ -13,7 +13,7 @@ Handler can run tools written for an artist’s workstation and display the inte
 
 Batch Render was written for Handler around the Niki production workflow. An operator can prepare a set of episodes, choose which shots to render and leave the queue to process them in order. The plugin knows which published scene belongs to a shot and uses the project’s repository presets to collect its dependencies.
 
-![Batch Render with two staged episodes and individual shot controls](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/batch-render.png)
+![Batch Render with two staged episodes and individual shot controls](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/batch-render.png)
 
 *Fresh capture of the current native plugin with an offline demonstration queue. The queue is paused; no frames were rendered for this presentation.*
 
@@ -51,7 +51,7 @@ The VFX example comes from Southpaw TACTIC’s original project template. It bri
 
 **Shot Planner** places the asset list and shot list side by side. Filters narrow the assets by category, sequence or shot. The link controls assign assets to shots; **Sequence Planner** uses the equivalent relationship at sequence level. The saved links can then be opened from the object views.
 
-![VFX Shot Planner: asset filters, shot list and asset links](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/vfx-planner.png)
+![VFX Shot Planner: asset filters, shot list and asset links](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/vfx-planner.png)
 
 ### Open the shot’s working sheet
 
@@ -61,7 +61,7 @@ The VFX example comes from Southpaw TACTIC’s original project template. It bri
 
 The retained Review flow starts with a snapshot. Choose a review session and submit that snapshot; the server checks that its context and version still match. Review submissions remain linked to the publication being discussed.
 
-![VFX Review form identifying SH010, animation version 1 and the review session](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/vfx-review.png)
+![VFX Review form identifying SH010, animation version 1 and the review session](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/vfx-review.png)
 
 ### What was restored
 

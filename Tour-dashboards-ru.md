@@ -6,7 +6,7 @@
 
 Дашборд — страница проекта с выбранными вами отчётами, объектами и действиями. Она собирается в визуальном редакторе и открывается из sidebar. Ниже два примера: сводка по производству и рабочая страница ассета.
 
-![Обзор производства — четыре метрики, групповые отчёты, диаграмма статусов и навигатор ассетов](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/dashboard-overview.png)
+![Обзор производства — четыре метрики, групповые отчёты, диаграмма статусов и навигатор ассетов](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/dashboard-overview.png)
 
 *Демонстрационный проект Orbit Studio. Показатели рассчитаны по его записям.*
 
@@ -20,7 +20,7 @@
 
 В **Asset desk** слева расположен список объектов, справа — превью, описание и действия выбранного ассета. Отсюда можно открыть редактирование или заметки.
 
-![Asset desk — Item View, информация выбранного объекта и штатные действия](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/dashboard-desk.png)
+![Asset desk — Item View, информация выбранного объекта и штатные действия](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/dashboard-desk.png)
 
 Подробности и действия следуют за выделением. Для разных типов объектов в дереве можно задать отдельные группы деталей.
 
@@ -28,7 +28,7 @@
 
 Редактор находится в **Administration → Page layouts**. Слева — дерево блоков, рядом — предпросмотр на данных проекта и свойства элемента. Блоки можно переставлять, менять размеры и отступы, выравнивать и привязывать друг к другу. Есть отмена изменений, проверка на другой ширине и XML-представление.
 
-![Page layouts — дерево блоков, предпросмотр производственных данных и свойства](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/dashboard-editor.png)
+![Page layouts — дерево блоков, предпросмотр производственных данных и свойства](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/dashboard-editor.png)
 
 | Блоки | Назначение |
 | --- | --- |

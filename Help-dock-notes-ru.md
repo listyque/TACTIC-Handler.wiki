@@ -65,9 +65,9 @@ Sync. Превью sKey используют тот же защищённый м
 
 На снимках показано содержимое панелей на тестовых данных. Окно или док сохраняет своё обычное поведение.
 
-![Быстрые поля инспектора](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/frame-objects-inspector-quick-ru.png)
+![Быстрые поля инспектора](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/frame-objects-inspector-quick-ru.png)
 
-![Текст заметки и вложения](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/frame-objects-note-files-ru.png)
+![Текст заметки и вложения](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/frame-objects-note-files-ru.png)
 
 Общая таблица и редакторы Task Manager, виртуальное создание и массовые изменения с явным выбором полей описаны в [Задачи и планирование](https://github.com/listyque/TACTIC-Handler/wiki/Help-tasks-ru). Настройки и права сохраняют действующих владельцев.
 

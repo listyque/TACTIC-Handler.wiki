@@ -1,4 +1,4 @@
-# ![TACTIC Handler](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/readme/wordmark.svg)
+# ![TACTIC Handler](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/readme/wordmark.svg)
 
 [English](https://github.com/listyque/TACTIC-Handler/wiki/Home) · [Русский](https://github.com/listyque/TACTIC-Handler/wiki/Home-ru)
 
@@ -8,7 +8,7 @@ Handler связывает данные проекта с файлами на к
 
 ## С чего начать
 
-1. [Установка и первое подключение](https://github.com/listyque/TACTIC-Handler/wiki/Handbook-ru).
+1. [Сборки Windows: чистая версия и демо](https://github.com/listyque/TACTIC-Handler/wiki/Windows-ru) · [Первое подключение](https://github.com/listyque/TACTIC-Handler/wiki/Handbook-ru).
 2. [Первый проект и рабочее пространство](https://github.com/listyque/TACTIC-Handler/wiki/Help-getting_started-ru).
 3. [Возможности Handler со скриншотами](https://github.com/listyque/TACTIC-Handler/wiki/Tour-product-tour-ru).
 

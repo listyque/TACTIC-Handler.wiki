@@ -1,7 +1,7 @@
 **English**
 
 - [Home](https://github.com/listyque/TACTIC-Handler/wiki/Home)
-- [Installation](https://github.com/listyque/TACTIC-Handler/wiki/Handbook)
+- [Installation](https://github.com/listyque/TACTIC-Handler/wiki/Windows)
 - [Feature tour](https://github.com/listyque/TACTIC-Handler/wiki/Tour-product-tour)
 - [User guide](https://github.com/listyque/TACTIC-Handler/wiki/User-guide)
 - [Assistant](https://github.com/listyque/TACTIC-Handler/wiki/Tour-assistant)
@@ -13,7 +13,7 @@
 **Русский**
 
 - [Главная](https://github.com/listyque/TACTIC-Handler/wiki/Home-ru)
-- [Установка](https://github.com/listyque/TACTIC-Handler/wiki/Handbook-ru)
+- [Установка](https://github.com/listyque/TACTIC-Handler/wiki/Windows-ru)
 - [Обзор возможностей](https://github.com/listyque/TACTIC-Handler/wiki/Tour-product-tour-ru)
 - [Руководство пользователя](https://github.com/listyque/TACTIC-Handler/wiki/User-guide-ru)
 - [Помощник](https://github.com/listyque/TACTIC-Handler/wiki/Tour-assistant-ru)

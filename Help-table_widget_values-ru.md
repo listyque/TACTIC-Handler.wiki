@@ -8,7 +8,7 @@
 <element name="tags"><display class="ArrayTableElementWdg" /></element>
 ```
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/table-widget-array-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/table-widget-array-th.png)
 
 ## XmlWdg
 
@@ -16,7 +16,7 @@
 <element name="snapshot"><display class="XmlWdg" /></element>
 ```
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/table-widget-xml-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/table-widget-xml-th.png)
 
 ## tactic.ui.table.JsonElementWdg
 
@@ -24,7 +24,7 @@
 <element name="metadata"><display class="tactic.ui.table.JsonElementWdg" /></element>
 ```
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/table-widget-json-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/table-widget-json-th.png)
 
 ## tactic.ui.table.SnapshotVersionElementWdg
 
@@ -32,7 +32,7 @@
 <element name="version"><display class="tactic.ui.table.SnapshotVersionElementWdg" /></element>
 ```
 
-![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/table-widget-snapshot_version-th.png)
+![TH](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/table-widget-snapshot_version-th.png)
 
 Array заменяет || на запятую с пробелом; NULL пустой. XML распаковывает нативный zlib: только для отображения и сохраняет некорректный текст рядом с ошибкой. JSON сортирует ключи, использует отступ в два пробела и заданную высоту. Версии: Нет версии / Последняя / Текущий / номер с padding; NULL теперь показывает Нет версии. Отображение не меняет объект и не исполняет текст как HTML/JS.
 

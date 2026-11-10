@@ -53,4 +53,4 @@
 
 На снимках показано содержимое панелей на тестовых данных. Окно или док сохраняет своё обычное поведение.
 
-![Панель пакетного создания](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/thlib/ui/help_articles/media/frame-objects-editor-tools-batch-ru.png)
+![Панель пакетного создания](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/thlib/ui/help_articles/media/frame-objects-editor-tools-batch-ru.png)

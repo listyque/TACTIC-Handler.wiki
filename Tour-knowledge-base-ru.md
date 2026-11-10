@@ -4,7 +4,7 @@
 
 База знаний хранит статьи проекта: инструкции, технические заметки, требования к сдаче. У статьи есть постоянная ссылка, вложения и связи с объектами. Панель можно держать рядом с Item View.
 
-![TACTIC Handler: справочник проекта, связанный ассет Survey Drone и оглавление статьи](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/knowledge-base.png)
+![TACTIC Handler: справочник проекта, связанный ассет Survey Drone и оглавление статьи](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/knowledge-base.png)
 
 ## Связи с объектами
 
@@ -25,11 +25,11 @@
 
 ## Visual и Markdown
 
-![Редактор статьи TACTIC Handler: форматирование и переключение Visual / Markdown](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/knowledge-editor.png)
+![Редактор статьи TACTIC Handler: форматирование и переключение Visual / Markdown](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/knowledge-editor.png)
 
 В режиме **Visual** текст оформляется кнопками редактора. **Markdown** открывает исходник той же статьи. Поддерживаются заголовки, списки, таблицы, цитаты, изображения, ссылки и блоки кода.
 
-![Та же статья в Markdown-редакторе Handler](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/knowledge-markdown.png)
+![Та же статья в Markdown-редакторе Handler](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/knowledge-markdown.png)
 
 Файлы загружаются в библиотеку статьи и хранятся через систему публикаций. Их можно вставлять в текст или давать постоянной ссылкой. Ссылки на ассеты ведут к самим объектам проекта.
 
@@ -46,7 +46,7 @@
 
 ## История редакций
 
-![TACTIC Handler: чтение предыдущей редакции с индикатором просмотра истории](https://raw.githubusercontent.com/listyque/TACTIC-Handler/95d4ee6c7cc29d3abce22fc3c1249205d0f4382e/docs/assets/product-tour/knowledge-history.png)
+![TACTIC Handler: чтение предыдущей редакции с индикатором просмотра истории](https://raw.githubusercontent.com/listyque/TACTIC-Handler/7d6277ec9f090c448c1a9540b3cdb42741057a8e/docs/assets/product-tour/knowledge-history.png)
 
 **Change history** показывает авторов, даты и изменённые поля. Выбранная редакция открывается для чтения: заголовок, описание и текст. Просмотр истории не восстанавливает и не публикует старую версию.
 

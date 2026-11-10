@@ -1,0 +1,1 @@
+[TACTIC-Handler](https://github.com/listyque/TACTIC-Handler) · [Releases](https://github.com/listyque/TACTIC-Handler/releases) · [Issues](https://github.com/listyque/TACTIC-Handler/issues) · [English](https://github.com/listyque/TACTIC-Handler/wiki/Home) · [Русский](https://github.com/listyque/TACTIC-Handler/wiki/Home-ru)
